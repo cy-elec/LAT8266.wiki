@@ -1,4 +1,4 @@
-Welcome to the LAT8266 wiki!
+# Welcome to the LAT8266 wiki!
 
 The LAT8266 Library implements an Interface for both, internal and external (Serial) use, to configure and control the ESP8266 easily. It's main purpose is the easy access for other MCUs, such as AVRs, to the ESP.\
 Note that the Library currently only supports STA mode.
