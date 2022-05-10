@@ -4,5 +4,5 @@ The LAT8266 Library implements an Interface for both, internal and external (Ser
 Note that the Library currently only supports STA mode.
 
 ## About
-* *Author:* **Felix Kröhnert**
+* Author: **Felix Kröhnert**
 * [LICENSE](https://github.com/Elec42/LAT8266/blob/main/LICENSE)
