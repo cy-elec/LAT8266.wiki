@@ -2,4 +2,5 @@
 
 - [[Home]]
 - [[Getting Started]]
+- [[Commands]]
 - [[Error-Codes and Issues]]
