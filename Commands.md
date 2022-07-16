@@ -1,5 +1,8 @@
 <p align="center" >
 <b><u>Commands</u></b><br><br>
+
+***
+
 <span><u>LAT</u></span>
 <span></span><br><br>
 <span><u>VER</u></span>
