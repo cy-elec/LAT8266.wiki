@@ -53,6 +53,8 @@
 <span></span><br><br>
 <span><u>WIFIRSSI</u></span>
 <span></span><br><br>
+<span><u>WIFICONN</u></span>
+<span></span><br><br>
 <span><u>WIFIIP</u></span>
 <span></span><br><br>
 <span><u>WIFICHNL</u></span>
