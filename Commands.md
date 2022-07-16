@@ -7,7 +7,9 @@
 <span><u>HELP</u></span>
 <span></span><br><br>
 </p>
+
 ***
+
 <p align="center" >
 <span><u>HTREQUEST</u></span>
 <span></span><br><br>
@@ -36,7 +38,9 @@
 <span><u>HTBUFFER</u></span>
 <span></span><br><br>
 </p>
+
 ***
+
 <p align="center" >
 <span><u>WIFISSID</u></span>
 <span></span><br><br>
@@ -61,7 +65,9 @@
 <span><u>WIFIDISC</u></span>
 <span></span><br><br>
 </p>
+
 ***
+
 <p align="center" >
 <span><u>MDNSSERVICE</u></span>
 <span></span><br><br>
@@ -70,7 +76,9 @@
 <span><u>MDNSNAME</u></span>
 <span></span><br><br>
 </p>
+
 ***
+
 <p align="center" >
 <span><u>REBOOT</u></span>
 <span></span><br><br>
