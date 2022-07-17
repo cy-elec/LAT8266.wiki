@@ -58,7 +58,7 @@ Commands may be chained with the separator `;`
 <span><u>HTCODE 12</u></span><br>
 <span>Get the HTTP response code</span><br><br>
 <span><u>HTBUFFER 123</u></span><br>
-<span>Toggle the HTTP internal buffer on or off.<br>When disabled, incoming header and body will be printed to UART immediately and not saved internally</span><br><br>
+<span>Toggle the HTTP internal buffer on or off.<br>When disabled, incoming header and body will be printed to UART immediately and not saved internally.<br>VALUES <code>TRUE | FALSE</code></span><br><br>
 </p>
 
 ***
@@ -81,9 +81,9 @@ Commands may be chained with the separator `;`
 <span><u>WIFINAME 123</u></span><br>
 <span>Set or Query Wi-Fi Name</span><br><br>
 <span><u>WIFIAUTO 3</u></span><br>
-<span>Set Wi-Fi auto-reconnect</span><br><br>
+<span>Set Wi-Fi auto-reconnect - VALUES <code>TRUE | FALSE</code></span><br><br>
 <span><u>WIFIAUTOSTART 23</u></span><br>
-<span>Set or Query Wi-Fi auto-connect on startup - connection to previously established Wi-Fi network</span><br><br>
+<span>Set or Query Wi-Fi auto-connect on startup - connection to previously established Wi-Fi network.<br>VALUES <code>TRUE | FALSE</code></span><br><br>
 <span><u>WIFISCAN 123</u></span><br>
 <span>Scan networks or Query last scan.<br> Set-Mode: Provide timeout in ms and execute</span><br><br>
 <span><u>WIFIDISC 1</u></span><br>
