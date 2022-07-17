@@ -2,5 +2,5 @@
 
 - [[Home]]
 - [[Getting Started]]
-- [[Commands]]
+- [[Commands, Functions and Variables]]
 - [[Error-Codes and Issues]]
