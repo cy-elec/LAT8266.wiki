@@ -23,7 +23,7 @@ Commands may be chained with the separator `;`
 
 <p align="center" >
 <span><u>LAT 1</u></span><br>
-<span>Simple Test Command that echoes "OK"</span><br><br>
+<span>Simple Test Command that echoes <code>OK</code></span><br><br>
 <span><u>VER 1</u></span><br>
 <span>Print version info</span><br><br>
 <span><u>HELP 1</u></span><br>
@@ -67,7 +67,7 @@ Commands may be chained with the separator `;`
 <span><u>WIFISSID 23</u></span><br>
 <span>Set or Query the Wi-Fi SSID</span><br><br>
 <span><u>WIFIPASSWD 23</u></span><br>
-<span>Set or Query the Wi-Fi Password.<br>Read access can be disabled by calling LAT8266_HIDE_PASSWD()</span><br><br>
+<span>Set or Query the Wi-Fi Password.<br>Read access can be disabled by calling <code>LAT8266_HIDE_PASSWD()</code></span><br><br>
 <span><u>WIFIRSSI 12</u></span><br>
 <span>Query RSSI</span><br><br>
 <span><u>WIFICONN 123</u></span><br>
