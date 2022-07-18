@@ -50,7 +50,7 @@ Commands may be chained with the separator `;`
 <span><u>HTHEADER 23</u></span><br>
 <span>Set the HTTP request Header manually.<br>To set the header, initiate the command with `HTHEADER=` and wait for the response `READ`.<br>Then transmit the whole header over UART.</span><br><br>
 <span><u>HTBODY 23</u></span><br>
-<span>Set the HTTP request Body manually.<br>To set the body, initiate the command with `HTBODY=` and wait for the response `READ`.<br>Then transmit the whole body over UART.</span><br><br>
+<span>Set the HTTP request Body manually.<br>To set the body, initiate the command with <code>HTBODY=</code> and wait for the response <code>READ</code>.<br>Then transmit the whole body over UART.</span><br><br>
 <span><u>HTHEADERIN 12</u></span><br>
 <span>Get the HTTP response header</span><br><br>
 <span><u>HTBODYIN 12</u></span><br>
