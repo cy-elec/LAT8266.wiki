@@ -114,6 +114,7 @@ Commands may be chained with the separator `;`
 
 | Function Name  | Description | Return Value|
 | ------------- | ------------- | ------------- |
+| WiFiStatusStr(void) | Reurns the current WiFi station status as text | String |
 | LAT8266_HIDE_PASSWD(void)  | Disable password query. Cannot be disabled until reboot  | void |
 | LAT8266_WEB_INTERFACE(bool/void) | Disable/Enable Reflect.Web Interface / get current value | void/bool |
 | connect(WIFI_CONNDEFAULTTIME, SILENT_MODE) | Connect to a specified network.<br>WIFI_CONNDEFAULTTIME - timeout in ms<br>SILENT_MODE - reduce output on UART| bool |
