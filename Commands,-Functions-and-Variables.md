@@ -91,6 +91,26 @@ Commands may be chained with the separator `;`
 </p>
 
 ***
+<p align="center">
+<span><u>APSSID 23</u></span><br>
+<span>Set or Query the softAP SSID</span><br><br>
+<span><u>APPASSWD 23</u></span><br>
+<span>Set or Query the softAP password</span><br><br>
+<span><u>APCONN 123</u></span><br>
+<span>Query connection or start softAP.<br>Set-Mode: Set max station num</span><br><br>
+<span><u>APDISC 1</u></span><br>
+<span>Disconnect softAp</span><br><br>
+<span><u>APIP 12</u></span><br>
+<span>Query the softAP WebInterface IP</span><br><br>
+<span><u>APSTATION 1</u></span><br>
+<span>Query the softAP connected station num.</span><br><br>
+<span><u>APMAC 1</u></span><br>
+<span>Query the softAP MAC address</span><br><br>
+<span><u>APHIDE 123</u></span><br>
+<span>Toggle the network visibility of the softAP.<br>VALUES <code>TRUE (hidden) | FALSE (visible)</code></span><br><br>
+</p>
+
+***
 
 <p align="center" >
 <span><u>MDNSSERVICE 23</u></span><br>
@@ -115,7 +135,8 @@ Commands may be chained with the separator `;`
 | Function Name  | Description | Return Value|
 | ------------- | ------------- | ------------- |
 | WiFiStatusStr(void) | Reurns the current WiFi station status as text | String |
-| LAT8266_HIDE_PASSWD(void)  | Disable password query. Cannot be disabled until reboot  | void |
+| LAT8266_HIDE_WIFI_PASSWD(void)  | Disable wifi password query. Cannot be disabled until reboot  | void |
+| LAT8266_HIDE_AP_PASSWD(void)  | Disable softAP password query. Cannot be disabled until reboot  | void |
 | LAT8266_WEB_INTERFACE(bool/void) | Disable/Enable Reflect.Web Interface / get current value | void/bool |
 | connect(WIFI_CONNDEFAULTTIME, SILENT_MODE) | Connect to a specified network.<br>WIFI_CONNDEFAULTTIME - timeout in ms<br>SILENT_MODE - reduce output on UART| bool |
 | disconnect(WIFI_CONNDEFAULTTIME) | Disconnect from current Wi-Fi network.<br>WIFI_CONNDEFAULTTIME - timeout in ms | bool |
