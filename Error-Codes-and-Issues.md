@@ -28,3 +28,4 @@
 | AP | ERROR CAP | APCONN failed to create softAP |
 | AP | ERROR SSID | APCONN SSID is empty |
 | AP | ERROR DISC | failed to disconnect softAP |
+| AP | ERROR PASSZ | password length is too short (must be >= 8) |
