@@ -24,3 +24,7 @@
 | WIFI | ERROR NOSCAN | WIFISCAN? invoked query before execution |
 | WIFI | ERROR SCANNING | WIFISCAN failed to scan |
 | WIFI | ERROR ACCESS | WIFIPASSWD? read access has been disabled |
+| AP | ERROR ACCESS | APPASSWD? read access has been disabled |
+| AP | ERROR CAP | APCONN failed to create softAP |
+| AP | ERROR SSID | APCONN SSID is empty |
+| AP | ERROR DISC | failed to disconnect softAP |
