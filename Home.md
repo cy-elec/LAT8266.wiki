@@ -7,7 +7,7 @@ The library supports both, STA and AP mode.
 Once this library has all the important features, it will be ported to the ESP32 – expect some additions like multi-cores :)
 
 #
-### Author: [Felix Kröhnert](https://github.com/Elec42)
+### Author: [Felix Kröhnert](https://github.com/cy-elec)
 
-### [Wiki](https://github.com/Elec42/LAT8266/wiki)
-### [LICENSE](https://github.com/Elec42/LAT8266/blob/main/LICENSE)
+### [Wiki](https://github.com/cy-elec/LAT8266/wiki)
+### [LICENSE](https://github.com/cy-elec/LAT8266/blob/main/LICENSE)
